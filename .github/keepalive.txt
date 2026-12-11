@@ -1,0 +1,6 @@
+keepalive: 2026-12-10
+Purpose: keep the scheduled workflow "sync-from-cfnew" enabled (GitHub disables scheduled workflows after 60 days without repository activity).
+Maintained by Eva every 50 days.
+
+
+
